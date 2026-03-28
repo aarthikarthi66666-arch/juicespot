@@ -1,0 +1,279 @@
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins&family=Playfair+Display&family=Raleway&display=swap');
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fffaf5;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: linear-gradient(90deg, #8a5915, #ffcc80);
+  color: white;
+  border-radius: 0 0 20px 20px;
+}
+
+/* LOGO */
+.logo {
+  font-family: 'Pacifico', cursive;
+  font-size: 32px;
+  color: white;
+}
+
+/* NAV */
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+}
+
+/* NAV HOVER */
+nav a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: white;
+  left: 0;
+  bottom: -6px;
+  transition: 0.4s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #ffe5b4, #ffd6cc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #5a1a00;
+  position: relative;
+  overflow: hidden;
+}
+
+/* HERO CONTENT */
+.hero-content {
+  max-width: 600px;
+}
+
+/* TITLE */
+.brand {
+  font-size: 65px;
+  font-family: 'Playfair Display', serif;
+}
+
+/* TAGLINE */
+.tagline {
+  margin: 15px 0;
+  font-family: 'Raleway', sans-serif;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #fff3e6;
+  color: #7a2208;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ffe0cc;
+  transform: scale(1.08);
+}
+
+/* FLOATING JUICE ANIMATION */
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #ffe5b4, #ffd6cc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #5a1a00;
+  position: relative;
+  overflow: hidden;
+}
+
+/* FLOATING ITEMS */
+.hero span {
+  position: absolute;
+  font-size: 28px;
+  animation: floatUp 6s linear infinite;
+  opacity: 0.8;
+}
+
+/* DIFFERENT POSITIONS */
+.hero span:nth-child(1) { left: 10%; animation-delay: 0s; }
+.hero span:nth-child(2) { left: 25%; animation-delay: 2s; }
+.hero span:nth-child(3) { left: 45%; animation-delay: 4s; }
+.hero span:nth-child(4) { left: 65%; animation-delay: 1s; }
+.hero span:nth-child(5) { left: 85%; animation-delay: 3s; }
+
+/* KEYFRAMES (IMPORTANT) */
+@keyframes floatUp {
+  0% {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
+
+/* PRODUCTS */
+.products {
+  padding: 60px 30px;
+  text-align: center;
+}
+
+.products h1 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 30px;
+}
+
+/* SMALL GRID */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 12px;
+  border-radius: 15px;
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* TEXT */
+.card h3 {
+  font-size: 15px;
+  margin: 8px 0;
+}
+
+.card p {
+  font-size: 13px;
+  color: #555;
+}
+
+/* BUTTON */
+.card button {
+  padding: 6px 12px;
+  border: none;
+  background: #c6670e;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  transform: scale(1.1);
+}
+
+/* ABOUT */
+.about-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 40px;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-image img {
+  width: 280px;
+  border-radius: 15px;
+}
+
+.about-text {
+  max-width: 400px;
+  font-size: 14px;
+}
+
+/* CONTACT */
+.contact {
+  text-align: center;
+  padding: 50px;
+  color: black;
+}
+
+.contact input,
+.contact textarea {
+  width: 300px;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  color: black;
+}
+
+/* FOOTER */
+.footer {
+  background: #656565;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .about-container {
+    flex-direction: column;
+  }
+
+  .brand {
+    font-size: 40px;
+  }
+}
